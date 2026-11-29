@@ -1,0 +1,18 @@
+# 실습 앱
+juice-shop/juice-shop
+digininja/DVWA
+OWASP/crAPI
+# 참고서
+HackTricks-wiki/hacktricks
+swisskyrepo/PayloadsAllTheThings
+OWASP/wstg
+OWASP/CheatSheetSeries
+GTFOBins/GTFOBins.github.io
+LOLBAS-Project/LOLBAS
+# 도구
+danielmiessler/SecLists
+peass-ng/PEASS-ng
+# Active Directory · 퍼플팀
+Orange-Cyberdefense/GOAD
+redcanaryco/atomic-red-team
+SigmaHQ/sigma
