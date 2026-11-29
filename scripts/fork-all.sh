@@ -6,7 +6,7 @@ ORG="${ORG:-sec-lib}"
 LIST="$(dirname "$0")/repos.txt"
 
 gh api "orgs/$ORG" --silent 2>/dev/null || { echo "Organization '$ORG' not found or not accessible." >&2; exit 1; }
-existing=$(gh repo list "$ORG" --fork --limit 1000 --json name -q '.[].name')
+existing=$(gh repo list "$ORG" --limit 1000 --json name -q '.[].name')
 
 grep -v -e '^#' -e '^[[:space:]]*$' "$LIST" | while read -r repo; do
     name=${repo#*/}
