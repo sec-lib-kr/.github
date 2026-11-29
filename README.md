@@ -1,6 +1,6 @@
-# sec-lib/.github
+# sec-lib-kr/.github
 
-`sec-lib` Organization의 소개 페이지와 관리 스크립트입니다.
+`sec-lib-kr` Organization의 소개 페이지와 관리 스크립트입니다.
 
 - [`profile/README.md`](profile/README.md): Organization 첫 화면에 표시되는 자료 목차
 - [`scripts/repos.txt`](scripts/repos.txt): 포크할 원본 레포 목록 (한 줄에 하나)

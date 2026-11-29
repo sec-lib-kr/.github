@@ -1,8 +1,8 @@
 #!/bin/sh
 # Sync every fork in the organization with its upstream (default branch).
-# Usage: scripts/sync-forks.sh          (ORG defaults to sec-lib; DRY_RUN=1 only prints)
+# Usage: scripts/sync-forks.sh          (ORG defaults to sec-lib-kr; DRY_RUN=1 only prints)
 set -u
-ORG="${ORG:-sec-lib}"
+ORG="${ORG:-sec-lib-kr}"
 
 gh api "orgs/$ORG" --silent 2>/dev/null || { echo "Organization '$ORG' not found or not accessible." >&2; exit 1; }
 

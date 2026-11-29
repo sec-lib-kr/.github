@@ -1,8 +1,8 @@
 #!/bin/sh
 # Fork every repo listed in repos.txt into the organization, skipping ones already forked.
-# Usage: scripts/fork-all.sh            (ORG defaults to sec-lib; DRY_RUN=1 only prints)
+# Usage: scripts/fork-all.sh            (ORG defaults to sec-lib-kr; DRY_RUN=1 only prints)
 set -eu
-ORG="${ORG:-sec-lib}"
+ORG="${ORG:-sec-lib-kr}"
 LIST="$(dirname "$0")/repos.txt"
 
 gh api "orgs/$ORG" --silent 2>/dev/null || { echo "Organization '$ORG' not found or not accessible." >&2; exit 1; }
