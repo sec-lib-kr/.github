@@ -12,6 +12,7 @@ LOLBAS-Project/LOLBAS
 # 도구
 danielmiessler/SecLists
 peass-ng/PEASS-ng
+vxcontrol/pentagi
 # Active Directory · 퍼플팀
 Orange-Cyberdefense/GOAD
 redcanaryco/atomic-red-team
