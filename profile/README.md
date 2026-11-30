@@ -30,6 +30,8 @@
 | --- | --- | --- |
 | [SecLists](https://github.com/sec-lib-kr/SecLists) | [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | 디렉터리·계정·비밀번호 사전 파일 |
 | [PEASS-ng](https://github.com/sec-lib-kr/PEASS-ng) | [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | linPEAS·winPEAS 권한 상승 점검 |
+| [artex-ko](https://github.com/sec-lib-kr/artex-ko) | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | LLM 멀티 에이전트 자율 침투 테스트 시스템 ARTEX의 다국어판(한국어 지원) |
+| [artex-ko-plus](https://github.com/sec-lib-kr/artex-ko-plus) | [bdg9412/artex-ko-plus](https://github.com/bdg9412/artex-ko-plus) | ARTEX 한국어판 기반의 방어 검증·침해 조사·자율헌팅 도구(AegisLoop) |
 
 ## Active Directory · 퍼플팀
 
