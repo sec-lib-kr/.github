@@ -1,7 +1,32 @@
 # sec-lib-kr
 
-웹 해킹·침투 테스트 학습에 쓰는 **공개 자료 모음**입니다. 여기 있는 레포는 모두 원본의 포크(사본)이며, 원작자의 라이선스를 따릅니다.
+웹 해킹·침투 테스트 학습에 쓰는 **공개 레포와 사이트를 한눈에 보는 목록**입니다. 여기 있는 레포는 모두 원본의 포크(사본)이며, 원작자의 라이선스를 따릅니다.
 최신 내용과 기여는 **원본 레포**에서 확인하세요. 포크는 정기적으로 원본과 동기화합니다.
+
+[학습 사이트](#학습-사이트) · [실습 앱](#실습-앱) · [참고서](#참고서) · [도구](#도구) · [Active Directory · 퍼플팀](#active-directory--퍼플팀)
+
+공부하는 순서는 [pentest-playbook의 학습 경로](https://github.com/mooooonmin/pentest-playbook#학습-경로)에 있습니다.
+
+## 학습 사이트
+
+포크할 수 없는 사이트는 링크로 모읍니다. 풀이를 공개하기 전에 각 사이트의 규칙을 확인하세요.
+
+| 분야 | 사이트 | 내용 |
+| --- | --- | --- |
+| 기초 | [OverTheWire](https://overthewire.org/wargames/) | SSH로 접속하는 워게임. Bandit(Linux 기초), Leviathan(기본 명령 활용) |
+| 기초 | [pwn.college](https://pwn.college/) | 애리조나 주립대의 무료 실습 플랫폼, Linux 기초부터 제공. 풀이 게시 자제 요청 |
+| 종합 | [Dreamhack](https://dreamhack.io) | 한국어 강의와 워게임 |
+| 종합 | [CyLab Security Academy](https://picoctf.org/) | 카네기멜런대의 무료 학습 플랫폼(이전 이름 picoCTF) |
+| 종합 | [TryHackMe](https://tryhackme.com) | 브라우저에서 하는 실습형 학습 |
+| 종합 | [Hack The Box](https://www.hackthebox.com) | 실습 머신과 챌린지 |
+| 웹 | [Natas](https://overthewire.org/wargames/natas/) | OverTheWire의 서버 쪽 웹 보안 기초 워게임 |
+| 웹 | [Web Security Academy](https://portswigger.net/web-security) | PortSwigger의 무료 웹 보안 강의와 실습 |
+| 웹 | [Hacker101 CTF](https://ctf.hacker101.com) | HackerOne의 무료 CTF |
+| 암호 | [CryptoHack](https://cryptohack.org) | 문제를 풀며 배우는 무료 암호학 학습 |
+| 클라우드 | [flAWS](http://flaws.cloud), [flAWS 2](http://flaws2.cloud) | AWS 설정 실수를 다루는 실습 |
+| 방어 | [CyberDefenders](https://cyberdefenders.org), [Blue Team Labs Online](https://blueteamlabs.online) | 블루팀 실습 |
+| 참고 | [MITRE ATT&CK](https://attack.mitre.org), [OWASP Top 10](https://owasp.org/Top10/) | 공격 기법 분류, 주요 웹 취약점 목록 |
+| 참고 | [InternalAllTheThings](https://swisskyrepo.github.io/InternalAllTheThings/) | Active Directory·내부망 침투 치트시트 |
 
 ## 실습 앱
 
@@ -12,6 +37,9 @@
 | [juice-shop](https://github.com/sec-lib-kr/juice-shop) | [juice-shop/juice-shop](https://github.com/juice-shop/juice-shop) | OWASP 대표 웹 취약점 실습 앱, 점수판 제공 |
 | [DVWA](https://github.com/sec-lib-kr/DVWA) | [digininja/DVWA](https://github.com/digininja/DVWA) | 고전 웹 취약점을 난이도별로 연습 |
 | [crAPI](https://github.com/sec-lib-kr/crAPI) | [OWASP/crAPI](https://github.com/OWASP/crAPI) | API 보안 실습 |
+| [WebGoat](https://github.com/sec-lib-kr/WebGoat) | [WebGoat/WebGoat](https://github.com/WebGoat/WebGoat) | 설명을 읽으며 푸는 OWASP 강의형 웹 실습 |
+| [dvws-node](https://github.com/sec-lib-kr/dvws-node) | [snoopysecurity/dvws-node](https://github.com/snoopysecurity/dvws-node) | REST·GraphQL·SOAP·XML-RPC 취약점 실습 |
+| [vulhub](https://github.com/sec-lib-kr/vulhub) | [vulhub/vulhub](https://github.com/vulhub/vulhub) | Docker로 띄우는 알려진 취약점 실습 환경 모음 |
 
 ## 참고서
 
@@ -23,6 +51,7 @@
 | [CheatSheetSeries](https://github.com/sec-lib-kr/CheatSheetSeries) | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 취약점별 방어 방법 |
 | [GTFOBins.github.io](https://github.com/sec-lib-kr/GTFOBins.github.io) | [GTFOBins/GTFOBins.github.io](https://github.com/GTFOBins/GTFOBins.github.io) | Linux 기본 프로그램 악용·권한 상승 |
 | [LOLBAS](https://github.com/sec-lib-kr/LOLBAS) | [LOLBAS-Project/LOLBAS](https://github.com/LOLBAS-Project/LOLBAS) | Windows 기본 프로그램 악용 |
+| [The-Hacker-Recipes](https://github.com/sec-lib-kr/The-Hacker-Recipes) | [The-Hacker-Recipes/The-Hacker-Recipes](https://github.com/The-Hacker-Recipes/The-Hacker-Recipes) | Active Directory 등 침투 기법 안내서 |
 
 ## 도구
 

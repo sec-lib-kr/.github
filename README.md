@@ -13,6 +13,8 @@
 2. `scripts/fork-all.sh` 실행
 3. `profile/README.md` 표에 한 줄 추가 후 커밋
 
+사이트는 포크할 수 없으므로 `profile/README.md`의 "학습 사이트" 표에만 추가합니다.
+
 ## 동기화
 
 ```bash

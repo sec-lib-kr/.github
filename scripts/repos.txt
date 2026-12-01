@@ -2,6 +2,9 @@
 juice-shop/juice-shop
 digininja/DVWA
 OWASP/crAPI
+WebGoat/WebGoat
+snoopysecurity/dvws-node
+vulhub/vulhub
 # 참고서
 HackTricks-wiki/hacktricks
 swisskyrepo/PayloadsAllTheThings
@@ -9,6 +12,7 @@ OWASP/wstg
 OWASP/CheatSheetSeries
 GTFOBins/GTFOBins.github.io
 LOLBAS-Project/LOLBAS
+The-Hacker-Recipes/The-Hacker-Recipes
 # 도구
 danielmiessler/SecLists
 peass-ng/PEASS-ng
