@@ -13,6 +13,7 @@ OWASP/CheatSheetSeries
 GTFOBins/GTFOBins.github.io
 LOLBAS-Project/LOLBAS
 The-Hacker-Recipes/The-Hacker-Recipes
+swisskyrepo/InternalAllTheThings
 # 도구
 danielmiessler/SecLists
 peass-ng/PEASS-ng
