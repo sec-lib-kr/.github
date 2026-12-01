@@ -22,6 +22,7 @@
 | 웹 | [Natas](https://overthewire.org/wargames/natas/) | OverTheWire의 서버 쪽 웹 보안 기초 워게임 |
 | 웹 | [Web Security Academy](https://portswigger.net/web-security) | PortSwigger의 무료 웹 보안 강의와 실습 |
 | 웹 | [Hacker101 CTF](https://ctf.hacker101.com) | HackerOne의 무료 CTF |
+| 시스템 | [Exploit Education](https://exploit.education/) | 가상머신 실습. Nebula(Linux 권한 상승), Phoenix(메모리 손상 기초), Fusion(최신 보호 기법) |
 | 암호 | [CryptoHack](https://cryptohack.org) | 문제를 풀며 배우는 무료 암호학 학습 |
 | 클라우드 | [flAWS](http://flaws.cloud), [flAWS 2](http://flaws2.cloud) | AWS 설정 실수를 다루는 실습 |
 | 방어 | [CyberDefenders](https://cyberdefenders.org), [Blue Team Labs Online](https://blueteamlabs.online) | 블루팀 실습 |
