@@ -26,7 +26,6 @@
 | 클라우드 | [flAWS](http://flaws.cloud), [flAWS 2](http://flaws2.cloud) | AWS 설정 실수를 다루는 실습 |
 | 방어 | [CyberDefenders](https://cyberdefenders.org), [Blue Team Labs Online](https://blueteamlabs.online) | 블루팀 실습 |
 | 참고 | [MITRE ATT&CK](https://attack.mitre.org), [OWASP Top 10](https://owasp.org/Top10/) | 공격 기법 분류, 주요 웹 취약점 목록 |
-| 참고 | [InternalAllTheThings](https://swisskyrepo.github.io/InternalAllTheThings/) | Active Directory·내부망 침투 치트시트 |
 
 ## 실습 앱
 
@@ -52,6 +51,7 @@
 | [GTFOBins.github.io](https://github.com/sec-lib-kr/GTFOBins.github.io) | [GTFOBins/GTFOBins.github.io](https://github.com/GTFOBins/GTFOBins.github.io) | Linux 기본 프로그램 악용·권한 상승 |
 | [LOLBAS](https://github.com/sec-lib-kr/LOLBAS) | [LOLBAS-Project/LOLBAS](https://github.com/LOLBAS-Project/LOLBAS) | Windows 기본 프로그램 악용 |
 | [The-Hacker-Recipes](https://github.com/sec-lib-kr/The-Hacker-Recipes) | [The-Hacker-Recipes/The-Hacker-Recipes](https://github.com/The-Hacker-Recipes/The-Hacker-Recipes) | Active Directory 등 침투 기법 안내서 |
+| [InternalAllTheThings](https://github.com/sec-lib-kr/InternalAllTheThings) | [swisskyrepo/InternalAllTheThings](https://github.com/swisskyrepo/InternalAllTheThings) | Active Directory·내부망 침투 치트시트 ([사이트](https://swisskyrepo.github.io/InternalAllTheThings/)). 원본에 라이선스 표기 없음 |
 
 ## 도구
 
