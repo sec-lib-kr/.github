@@ -63,6 +63,10 @@
 | [pentagi](https://github.com/sec-lib-kr/pentagi) | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 격리된 Docker 환경에서 도구를 실행하는 AI 에이전트 자율 침투 테스트 시스템 |
 | [artex-ko](https://github.com/sec-lib-kr/artex-ko) | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | LLM 멀티 에이전트 자율 침투 테스트 시스템 ARTEX의 다국어판(한국어 지원) |
 | [artex-ko-plus](https://github.com/sec-lib-kr/artex-ko-plus) | [bdg9412/artex-ko-plus](https://github.com/bdg9412/artex-ko-plus) | ARTEX 한국어판 기반의 방어 검증·침해 조사·자율헌팅 도구(AegisLoop) |
+| [ghidra](https://github.com/sec-lib-kr/ghidra) | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 미국 NSA가 만든 리버스 엔지니어링 프레임워크. 디스어셈블·디컴파일·스크립팅 |
+| [codex-security](https://github.com/sec-lib-kr/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | OpenAI의 코드 취약점 탐지·검증·수정 CLI와 TypeScript SDK |
+| [AutoRuns](https://github.com/sec-lib-kr/AutoRuns) | [p0w3rsh3ll/AutoRuns](https://github.com/p0w3rsh3ll/AutoRuns) | 침해사고 대응 때 Windows 자동 실행(지속성) 항목을 수집하는 PowerShell 모듈 |
+| [aimap](https://github.com/sec-lib-kr/aimap) | [BishopFox/aimap](https://github.com/BishopFox/aimap) | 외부에 노출된 MCP 서버·Ollama·vLLM 등 AI 서비스를 찾아 점검하는 도구 |
 
 ## Active Directory · 퍼플팀
 

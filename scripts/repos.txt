@@ -18,6 +18,10 @@ swisskyrepo/InternalAllTheThings
 danielmiessler/SecLists
 peass-ng/PEASS-ng
 vxcontrol/pentagi
+NationalSecurityAgency/ghidra
+openai/codex-security
+p0w3rsh3ll/AutoRuns
+BishopFox/aimap
 # Active Directory · 퍼플팀
 Orange-Cyberdefense/GOAD
 redcanaryco/atomic-red-team
