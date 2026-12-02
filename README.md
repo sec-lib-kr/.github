@@ -1,6 +1,6 @@
 # sec-lib-kr/.github
 
-`sec-lib-kr` Organization의 소개 페이지와 관리 스크립트입니다.
+`sec-lib-kr` Organization의 소개 페이지와 관리 스크립트.
 
 - [`profile/README.md`](profile/README.md): Organization 첫 화면에 표시되는 자료 목차
 - [`scripts/repos.txt`](scripts/repos.txt): 포크할 원본 레포 목록 (한 줄에 하나)
@@ -13,7 +13,7 @@
 2. `scripts/fork-all.sh` 실행
 3. `profile/README.md` 표에 한 줄 추가 후 커밋
 
-사이트는 포크할 수 없으므로 `profile/README.md`의 "학습 사이트" 표에만 추가합니다.
+사이트는 포크할 수 없으므로 `profile/README.md`의 "학습 사이트" 표에만 추가.
 
 ## 동기화
 
@@ -21,4 +21,4 @@
 scripts/sync-forks.sh
 ```
 
-GitHub CLI(`gh`)로 로그인돼 있어야 합니다. 포크에 직접 커밋한 내용이 있어 원본과 충돌하면 그 레포는 건너뛰고 목록을 출력합니다.
+GitHub CLI(`gh`) 로그인 필요. 포크에 직접 커밋한 내용이 원본과 충돌하면 그 레포는 건너뛰고 목록만 출력.
