@@ -3,7 +3,7 @@
 웹 해킹·침투 테스트 학습에 쓰는 **공개 레포와 사이트를 한눈에 보는 목록**입니다. 여기 있는 레포는 모두 원본의 포크(사본)이며, 원작자의 라이선스를 따릅니다.
 최신 내용과 기여는 **원본 레포**에서 확인하세요. 포크는 정기적으로 원본과 동기화합니다.
 
-[학습 사이트](#학습-사이트) · [실습 앱](#실습-앱) · [참고서](#참고서) · [도구](#도구) · [Active Directory · 퍼플팀](#active-directory--퍼플팀)
+[학습 사이트](#학습-사이트) · [실습 앱](#실습-앱) · [참고서](#참고서) · [도구](#도구) · [AI 보안 스킬](#ai-보안-스킬) · [Active Directory · 퍼플팀](#active-directory--퍼플팀)
 
 공부하는 순서는 [pentest-playbook의 학습 경로](https://github.com/mooooonmin/pentest-playbook#학습-경로)에 있습니다.
 
@@ -67,6 +67,16 @@
 | [codex-security](https://github.com/sec-lib-kr/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | OpenAI의 코드 취약점 탐지·검증·수정 CLI와 TypeScript SDK |
 | [AutoRuns](https://github.com/sec-lib-kr/AutoRuns) | [p0w3rsh3ll/AutoRuns](https://github.com/p0w3rsh3ll/AutoRuns) | 침해사고 대응 때 Windows 자동 실행(지속성) 항목을 수집하는 PowerShell 모듈 |
 | [aimap](https://github.com/sec-lib-kr/aimap) | [BishopFox/aimap](https://github.com/BishopFox/aimap) | 외부에 노출된 MCP 서버·Ollama·vLLM 등 AI 서비스를 찾아 점검하는 도구 |
+
+## AI 보안 스킬
+
+Claude Code 같은 코딩 에이전트에 설치해 쓰는 스킬과 MCP 서버입니다. 허가받은 대상에만 사용하세요.
+
+| 포크 | 원본 | 내용 |
+| --- | --- | --- |
+| [security-audit-skill](https://github.com/sec-lib-kr/security-audit-skill) | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Cloudflare의 코드 보안 감사 스킬. 정찰부터 후보 검증·독립 재확인까지 6단계로 진행하고 결과를 기계가 읽을 수 있는 형식으로 남김 |
+| [Claude-BugHunter](https://github.com/sec-lib-kr/Claude-BugHunter) | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 버그 바운티·외부 레드팀용 Claude Code 스킬 묶음. 24개 취약점 유형별 공개 보고서 패턴 수록 |
+| [rea](https://github.com/sec-lib-kr/rea) | [morluto/rea](https://github.com/morluto/rea) | 앱 동작부터 네이티브 바이너리까지 에이전트로 리버스 엔지니어링하는 MCP 서버 |
 
 ## Active Directory · 퍼플팀
 
