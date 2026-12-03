@@ -53,6 +53,11 @@
 | [LOLBAS](https://github.com/sec-lib-kr/LOLBAS) | [LOLBAS-Project/LOLBAS](https://github.com/LOLBAS-Project/LOLBAS) | Windows 기본 프로그램 악용 |
 | [The-Hacker-Recipes](https://github.com/sec-lib-kr/The-Hacker-Recipes) | [The-Hacker-Recipes/The-Hacker-Recipes](https://github.com/The-Hacker-Recipes/The-Hacker-Recipes) | Active Directory 등 침투 기법 안내서 |
 | [InternalAllTheThings](https://github.com/sec-lib-kr/InternalAllTheThings) | [swisskyrepo/InternalAllTheThings](https://github.com/swisskyrepo/InternalAllTheThings) | Active Directory·내부망 침투 치트시트 ([사이트](https://swisskyrepo.github.io/InternalAllTheThings/)). 원본에 라이선스 표기 없음 |
+| [ASVS](https://github.com/sec-lib-kr/ASVS) | [OWASP/ASVS](https://github.com/OWASP/ASVS) | OWASP 애플리케이션 보안 검증 기준. 웹 앱이 갖춰야 할 보안 요구사항 목록 |
+| [mastg](https://github.com/sec-lib-kr/mastg) | [OWASP/mastg](https://github.com/OWASP/mastg) | OWASP 모바일 앱(Android·iOS) 보안 테스트 가이드 |
+| [masvs](https://github.com/sec-lib-kr/masvs) | [OWASP/masvs](https://github.com/OWASP/masvs) | OWASP 모바일 앱 보안 검증 기준. mastg가 점검하는 요구사항 목록 |
+| [www-project-top-10-for-large-language-model-applications](https://github.com/sec-lib-kr/www-project-top-10-for-large-language-model-applications) | [OWASP/www-project-top-10-for-large-language-model-applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) | OWASP LLM 애플리케이션 10대 보안 위험(프롬프트 인젝션 등) |
+| [the-book-of-secret-knowledge](https://github.com/sec-lib-kr/the-book-of-secret-knowledge) | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 보안·네트워크·시스템 관리 도구와 치트시트 모음. 원본은 2024년 11월 이후 업데이트 없음 |
 
 ## 도구
 
@@ -67,6 +72,7 @@
 | [codex-security](https://github.com/sec-lib-kr/codex-security) | [openai/codex-security](https://github.com/openai/codex-security) | OpenAI의 코드 취약점 탐지·검증·수정 CLI와 TypeScript SDK |
 | [AutoRuns](https://github.com/sec-lib-kr/AutoRuns) | [p0w3rsh3ll/AutoRuns](https://github.com/p0w3rsh3ll/AutoRuns) | 침해사고 대응 때 Windows 자동 실행(지속성) 항목을 수집하는 PowerShell 모듈 |
 | [aimap](https://github.com/sec-lib-kr/aimap) | [BishopFox/aimap](https://github.com/BishopFox/aimap) | 외부에 노출된 MCP 서버·Ollama·vLLM 등 AI 서비스를 찾아 점검하는 도구 |
+| [garak](https://github.com/sec-lib-kr/garak) | [NVIDIA/garak](https://github.com/NVIDIA/garak) | NVIDIA의 LLM 취약점 스캐너. 프롬프트 인젝션·탈옥·데이터 유출 등을 자동 점검 |
 
 ## AI 보안 스킬
 

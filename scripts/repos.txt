@@ -14,6 +14,11 @@ GTFOBins/GTFOBins.github.io
 LOLBAS-Project/LOLBAS
 The-Hacker-Recipes/The-Hacker-Recipes
 swisskyrepo/InternalAllTheThings
+OWASP/ASVS
+OWASP/mastg
+OWASP/masvs
+OWASP/www-project-top-10-for-large-language-model-applications
+trimstray/the-book-of-secret-knowledge
 # 도구
 danielmiessler/SecLists
 peass-ng/PEASS-ng
@@ -22,6 +27,7 @@ NationalSecurityAgency/ghidra
 openai/codex-security
 p0w3rsh3ll/AutoRuns
 BishopFox/aimap
+NVIDIA/garak
 # AI 보안 스킬
 cloudflare/security-audit-skill
 elementalsouls/Claude-BugHunter
