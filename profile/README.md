@@ -3,7 +3,7 @@
 웹 해킹·침투 테스트 학습에 쓰는 **공개 레포와 사이트 목록**. 모든 레포는 원본의 포크(사본)이며 원작자의 라이선스를 따름.
 최신 내용 확인과 기여는 **원본 레포**에서. 포크는 정기적으로 원본과 동기화.
 
-[학습 사이트](#학습-사이트) · [실습 앱](#실습-앱) · [참고서](#참고서) · [도구](#도구) · [AI 보안 스킬](#ai-보안-스킬) · [Active Directory · 퍼플팀](#active-directory--퍼플팀)
+[학습 사이트](#학습-사이트) · [실습 앱](#실습-앱) · [참고서](#참고서) · [도구](#도구) · [AI 보안 스킬](#ai-보안-스킬) · [Active Directory · 퍼플팀](#active-directory--퍼플팀) · [학습·자격증](#학습자격증)
 
 공부 순서는 [pentest-playbook의 학습 경로](https://github.com/mooooonmin/pentest-playbook#학습-경로) 참고.
 
@@ -92,6 +92,20 @@ Claude Code 같은 코딩 에이전트에 설치해 쓰는 스킬과 MCP 서버.
 | [GOAD](https://github.com/sec-lib-kr/GOAD) | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | Active Directory 침투 실습 환경 |
 | [atomic-red-team](https://github.com/sec-lib-kr/atomic-red-team) | [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) | MITRE ATT&CK 기법별 공격 테스트 |
 | [sigma](https://github.com/sec-lib-kr/sigma) | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | 공통 형식 탐지 규칙 |
+
+## 학습·자격증
+
+OSCP 같은 자격증 준비에 쓰는 개인 정리 자료. 2024년 11월 OSCP+ 개편 전 자료가 많으므로 시험 형식은 OffSec 공식 안내로 확인.
+
+| 포크 | 원본 | 내용 |
+| --- | --- | --- |
+| [OSCP-Human-Guide](https://github.com/sec-lib-kr/OSCP-Human-Guide) | [six2dez/OSCP-Human-Guide](https://github.com/six2dez/OSCP-Human-Guide) | 합격자가 정리한 준비 과정과 시험 요령. 2022년 이후 갱신 없음 |
+| [PWK-OSCP-Preparation-Roadmap](https://github.com/sec-lib-kr/PWK-OSCP-Preparation-Roadmap) | [security-prince/PWK-OSCP-Preparation-Roadmap](https://github.com/security-prince/PWK-OSCP-Preparation-Roadmap) | 주제별 준비 로드맵과 자료 링크 |
+| [OSCP-Tricks](https://github.com/sec-lib-kr/OSCP-Tricks) | [rodolfomarianocy/OSCP-Tricks](https://github.com/rodolfomarianocy/OSCP-Tricks) | 강의·실습 문제·연습 머신을 모은 준비 가이드 |
+| [Hack-the-Box-OSCP-Preparation](https://github.com/sec-lib-kr/Hack-the-Box-OSCP-Preparation) | [rkhal101/Hack-the-Box-OSCP-Preparation](https://github.com/rkhal101/Hack-the-Box-OSCP-Preparation) | OSCP와 비슷한 Hack The Box 머신 풀이 모음. 2020년 이후 갱신 없음 |
+| [OSCP-Cheatsheet](https://github.com/sec-lib-kr/OSCP-Cheatsheet) | [saisathvik1/OSCP-Cheatsheet](https://github.com/saisathvik1/OSCP-Cheatsheet) | 정찰부터 권한 상승·AD까지 단계별 명령 치트시트 |
+| [oscp_cheatsheet](https://github.com/sec-lib-kr/oscp_cheatsheet) | [CountablyInfinite/oscp_cheatsheet](https://github.com/CountablyInfinite/oscp_cheatsheet) | 합격 과정에서 쓴 명령·도구·기법 모음. 2021년 이후 갱신 없음 |
+| [OSCP-Notes-Template](https://github.com/sec-lib-kr/OSCP-Notes-Template) | [Twigonometry/OSCP-Notes-Template](https://github.com/Twigonometry/OSCP-Notes-Template) | 복습 노트용 Obsidian 볼트 템플릿 |
 
 ---
 
