@@ -39,3 +39,12 @@ morluto/rea
 Orange-Cyberdefense/GOAD
 redcanaryco/atomic-red-team
 SigmaHQ/sigma
+
+# 학습·자격증
+six2dez/OSCP-Human-Guide
+security-prince/PWK-OSCP-Preparation-Roadmap
+rodolfomarianocy/OSCP-Tricks
+rkhal101/Hack-the-Box-OSCP-Preparation
+saisathvik1/OSCP-Cheatsheet
+CountablyInfinite/oscp_cheatsheet
+Twigonometry/OSCP-Notes-Template
