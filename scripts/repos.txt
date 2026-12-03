@@ -23,6 +23,8 @@ trimstray/the-book-of-secret-knowledge
 danielmiessler/SecLists
 peass-ng/PEASS-ng
 vxcontrol/pentagi
+jiwoochris/artex-global artex-ko
+bdg9412/artex-ko-plus
 NationalSecurityAgency/ghidra
 openai/codex-security
 p0w3rsh3ll/AutoRuns
