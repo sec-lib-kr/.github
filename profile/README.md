@@ -73,6 +73,7 @@
 | [AutoRuns](https://github.com/sec-lib-kr/AutoRuns) | [p0w3rsh3ll/AutoRuns](https://github.com/p0w3rsh3ll/AutoRuns) | 침해사고 대응 때 Windows 자동 실행(지속성) 항목을 수집하는 PowerShell 모듈 |
 | [aimap](https://github.com/sec-lib-kr/aimap) | [BishopFox/aimap](https://github.com/BishopFox/aimap) | 외부에 노출된 MCP 서버·Ollama·vLLM 등 AI 서비스를 찾아 점검하는 도구 |
 | [garak](https://github.com/sec-lib-kr/garak) | [NVIDIA/garak](https://github.com/NVIDIA/garak) | NVIDIA의 LLM 취약점 스캐너. 프롬프트 인젝션·탈옥·데이터 유출 등을 자동 점검 |
+| [Netryx-Astra-V2-Geolocation-Tool](https://github.com/sec-lib-kr/Netryx-Astra-V2-Geolocation-Tool) | [sparkyniner/Netryx-Astra-V2-Geolocation-Tool](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool) | 거리 사진으로 촬영 위치를 추정하는 이미지 지오로케이션 도구(OSINT) |
 
 ## AI 보안 스킬
 
