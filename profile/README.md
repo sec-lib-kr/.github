@@ -74,6 +74,8 @@
 | [aimap](https://github.com/sec-lib-kr/aimap) | [BishopFox/aimap](https://github.com/BishopFox/aimap) | 외부에 노출된 MCP 서버·Ollama·vLLM 등 AI 서비스를 찾아 점검하는 도구 |
 | [garak](https://github.com/sec-lib-kr/garak) | [NVIDIA/garak](https://github.com/NVIDIA/garak) | NVIDIA의 LLM 취약점 스캐너. 프롬프트 인젝션·탈옥·데이터 유출 등을 자동 점검 |
 | [Netryx-Astra-V2-Geolocation-Tool](https://github.com/sec-lib-kr/Netryx-Astra-V2-Geolocation-Tool) | [sparkyniner/Netryx-Astra-V2-Geolocation-Tool](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool) | 거리 사진으로 촬영 위치를 추정하는 이미지 지오로케이션 도구(OSINT) |
+| [zmap](https://github.com/sec-lib-kr/zmap) | [zmap/zmap](https://github.com/zmap/zmap) | 인터넷 전체 규모를 빠르게 훑는 단일 패킷 네트워크 스캐너 |
+| [zgrab2](https://github.com/sec-lib-kr/zgrab2) | [zmap/zgrab2](https://github.com/zmap/zgrab2) | ZMap으로 찾은 호스트의 배너·TLS 등 애플리케이션 계층 정보를 수집하는 스캐너 |
 
 ## AI 보안 스킬
 
