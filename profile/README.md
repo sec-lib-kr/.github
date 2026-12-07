@@ -76,6 +76,7 @@
 | [Netryx-Astra-V2-Geolocation-Tool](https://github.com/sec-lib-kr/Netryx-Astra-V2-Geolocation-Tool) | [sparkyniner/Netryx-Astra-V2-Geolocation-Tool](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool) | 거리 사진으로 촬영 위치를 추정하는 이미지 지오로케이션 도구(OSINT) |
 | [zmap](https://github.com/sec-lib-kr/zmap) | [zmap/zmap](https://github.com/zmap/zmap) | 인터넷 전체 규모를 빠르게 훑는 단일 패킷 네트워크 스캐너 |
 | [zgrab2](https://github.com/sec-lib-kr/zgrab2) | [zmap/zgrab2](https://github.com/zmap/zgrab2) | ZMap으로 찾은 호스트의 배너·TLS 등 애플리케이션 계층 정보를 수집하는 스캐너 |
+| [unleashed-firmware](https://github.com/sec-lib-kr/unleashed-firmware) | [DarkFlippers/unleashed-firmware](https://github.com/DarkFlippers/unleashed-firmware) | Flipper Zero용 비공식 펌웨어. Sub-GHz·RFID·NFC 등 무선·하드웨어 실습 |
 
 ## AI 보안 스킬
 
