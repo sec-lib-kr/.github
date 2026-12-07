@@ -31,6 +31,8 @@ p0w3rsh3ll/AutoRuns
 BishopFox/aimap
 NVIDIA/garak
 sparkyniner/Netryx-Astra-V2-Geolocation-Tool
+zmap/zmap
+zmap/zgrab2
 # AI 보안 스킬
 cloudflare/security-audit-skill
 elementalsouls/Claude-BugHunter
